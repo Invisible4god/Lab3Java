@@ -1,7 +1,7 @@
 package ru.guryev.weapon;
 
 public abstract class Weapon {
-    protected int ammo;   // 8.2: было private, стало protected
+    protected int ammo;   //было private, стало protected
 
     public Weapon(int ammo) {
         if (ammo < 0) throw new RuntimeException("Патронов не может быть < 0");
