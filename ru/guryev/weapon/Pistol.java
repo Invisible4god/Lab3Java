@@ -3,7 +3,7 @@ package ru.guryev.weapon;
 
 public class Pistol extends Weapon {
 
-    private final int maxAmmo;   //максимальная вместимость (не меняется)
+    private final int maxAmmo;   //максимальная вместимость
 
     public Pistol(int maxAmmo) {
         super(0); //создаём пустым
