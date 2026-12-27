@@ -78,7 +78,7 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        System.out.println("=== Лабораторная №3 (Вариант 4) ===\n");
+        System.out.println("Лабораторная №3 (Вариант 4)\n");
 
         demoNames();
         demoPistol();
@@ -352,7 +352,7 @@ private static int readShooterNumber(String prompt) {
 }
 
     private static void demoPoints() {
-        System.out.println("--- 6.2 Сравнение точек ---");
+        System.out.println("6.2 Сравнение точек");
         Point a = new Point(readInt("Точка A - X: "), readInt("Точка A - Y: "));
         Point b = new Point(readInt("Точка B - X: "), readInt("Точка B - Y: "));
         System.out.println(a + " equals " + b + " ? " + a.equals(b));
@@ -360,7 +360,7 @@ private static int readShooterNumber(String prompt) {
     }
 
     private static void demoPow(String[] args) {
-        System.out.println("--- 7.3 Возведение в степень ---");
+        System.out.println("7.3 Возведение в степень");
         String xStr, yStr;
         if (args.length >= 2) {
             xStr = args[0];
