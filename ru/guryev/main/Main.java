@@ -80,8 +80,8 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Лабораторная №3 (Вариант 4)\n");
 
-        demoNames();
         demoPistol();
+        demoNames();
         demoPhoneBook();
         demoMachineGun();
         demoShooters();
@@ -355,7 +355,7 @@ private static int readShooterNumber(String prompt) {
         System.out.println("6.2 Сравнение точек");
         Point a = new Point(readInt("Точка A - X: "), readInt("Точка A - Y: "));
         Point b = new Point(readInt("Точка B - X: "), readInt("Точка B - Y: "));
-        System.out.println(a + " equals " + b + " ? " + a.equals(b));
+        System.out.println(a + " равно " + b + " ? " + a.equals(b));
         System.out.println();
     }
 
